@@ -46,7 +46,7 @@ A weather application using API integration.
 
 \<!-- Replace USERNAME with your GitHub username -->
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Chaitanya-Parab&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Chaitanya-Parab\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab\&layout=compact\&theme=tokyonight)" height="165"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?Chaitanya-Parab=Chaitanya-Parab&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Chaitanya-Parab\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab\&layout=compact\&theme=tokyonight)" height="165"/> \</p>
 
 ## 🤝 Connect With Me
 
