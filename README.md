@@ -2,10 +2,6 @@
 
 ### Aspiring AI/ML Engineer | Computer Science Engineering Student
 
-\<!-- Animated typing effect: replace the URL with your generated SVG URL -->
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Computer+Science+Engineering+Student" alt="Typing SVG" /></a>
-
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Engineering student.
