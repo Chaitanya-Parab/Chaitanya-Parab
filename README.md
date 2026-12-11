@@ -1,38 +1,62 @@
-# Hi there, I'm Chaitanya Parab! 👋
+# Hi, I'm Chaitanya Parab 👋
 
-### 💻 Computer Science Engineering Student | Aspiring Software Developer | AI Enthusiast
+### Aspiring AI/ML Engineer | Computer Science Engineering Student
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering student passionate about building projects, exploring emerging technologies, and contributing to open-source communities.
+\<!-- Animated typing effect: replace the URL with your generated SVG URL -->
 
-### 🚀 About Me
-- 🎓 Final year student.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Computer+Science+Engineering+Student" alt="Typing SVG" /></a>
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science Engineering student.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
-- 💻 Interested in Full Stack Development and Problem Solving.
-- 🌱 Learning new technologies and improving my development skills.
-- 🌍 Exploring open-source contributions through GSoC.
+- 🐍 Learning Python, Deep Learning, NLP and LLMs.
+- 💻 Interested in Software Development and AI-powered applications.
+- 🚀 Building practical projects and contributing to open source.
+- 📚 Always curious to learn, build and grow.
 
-### 🛠️ Technical Skills
-- **Languages:** Python, Java, JavaScript
-- **Frontend:** HTML, CSS, React, Bootstrap
-- **AI/ML:** Machine Learning, Generative AI, NLP
-- **Tools:** Git, GitHub, VS Code, Figma, Postman
-- **Cloud:** Google Cloud Platform
+## 🛠️ Tech Stack
 
-### 📌 Featured Projects
-- Working on research oriented and machine learning project(AI Predictive Machine Maintenance System)
-- Weather Dashboard
-- AI & Machine Learning Projects
-- Web Development Projects
-- Open Source Contributions
+**Languages:** Python | Java | JavaScript
 
-### 🏆 Achievements
-- GirlScript Summer of Code Contributor
-- Google Cloud Arcade Champion
-- CodeChef Problem Solving Streak
-- IBM SkillsBuild AI Agent Architecture
+**Frontend:** HTML | CSS | React | Bootstrap
 
-### 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/chaitanya-parab/
-- GitHub: https://github.com/Chaitanya-Parab
+**AI/ML:** Machine Learning | Deep Learning | NLP | PyTorch
 
-⭐ Thanks for visiting my profile!
+**Tools:** Git | GitHub | VS Code | Streamlit
+
+## 🚀 Featured Projects
+
+### 1. Mini GPT – Next Word Predictor
+
+A tiny GPT-style language model built from scratch using Python and PyTorch, implementing Transformer architecture and next-token prediction.
+
+### 2. NutriHer
+
+An AI-powered nutrition and wellness application concept.
+
+### 3. Weather Application
+
+A weather application using API integration.
+
+## 🏆 Achievements & Learning
+
+- Open-source contributor – GirlScript Summer of Code.
+- Google Cloud Arcade participant.
+- Solved 500+ coding problems on CodeChef.
+- Exploring Generative AI and LLM development.
+
+## 📊 GitHub Statistics
+
+\<!-- Replace USERNAME with your GitHub username -->
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Chaitanya-Parab&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Chaitanya-Parab\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-Parab\&layout=compact\&theme=tokyonight)" height="165"/> \</p>
+
+## 🤝 Connect With Me
+
+- LinkedIn: [https://www.linkedin.com/in/chaitanya-parab/](https://www.linkedin.com/in/chaitanya-parab/)
+- GitHub: [https://github.com/Chaitanya-Parab](https://github.com/Chaitanya-Parab)
+
+---
+
+⭐ *Learning, building and exploring the world of technology.*
