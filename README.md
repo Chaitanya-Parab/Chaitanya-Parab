@@ -45,7 +45,7 @@ A weather application using API integration.
 ## 🤝 Connect With Me
 
 - LinkedIn: [https://www.linkedin.com/in/chaitanya-parab/](https://www.linkedin.com/in/chaitanya-parab/)
-- GitHub: [https://github.com/Chaitanya-Parab](https://github.com/Chaitanya-Parab)
+- Pinterest: [https://in.pinterest.com/ArtfulVibesStudio19/](https://in.pinterest.com/ArtfulVibesStudio19/)
 
 ---
 
