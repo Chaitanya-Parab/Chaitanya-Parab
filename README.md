@@ -110,16 +110,6 @@ An interactive tool that demonstrates how documents are divided into smaller chu
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Chaitanya-Parab&theme=tokyo-night&hide_border=true)
-
-</div>
-
----
-
 ## 🤝 Let's Connect!
 
 I'm always interested in connecting with developers, AI enthusiasts, and open-source contributors.
