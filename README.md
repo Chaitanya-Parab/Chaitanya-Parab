@@ -23,17 +23,29 @@
 
 ## 🚀 Featured Projects
 
-### 1. Mini GPT – Next Word Predictor
+1. DocuMind AI – PDF Research Workspace
 
-A tiny GPT-style language model built from scratch using Python and PyTorch, implementing Transformer architecture and next-token prediction.
+A local-first AI-powered PDF research application that allows users to upload documents, ask questions, and retrieve answers grounded in document content with page-level evidence.
 
-### 2. NutriHer
+Tech: React, FastAPI, Python, OCR, Embeddings, Gemini API
 
-An AI-powered nutrition and wellness application concept.
+2. QuerySense AI – Semantic Search Engine
 
-### 3. Weather Application
+A semantic search application that uses text embeddings and cosine similarity to retrieve relevant information based on meaning rather than exact keyword matching.
 
-A weather application using API integration.
+Tech: Python, Streamlit, Sentence Transformers, Scikit-learn, NumPy
+
+3. ContextAI – Smart Personal Assistant
+
+A Flask-based application demonstrating context engineering by organizing instructions, relevant information, and conversation context to generate more useful AI responses.
+
+Tech: Python, Flask, Generative AI
+
+4. Text Chunking Visualizer
+
+An interactive tool that demonstrates how documents are divided into smaller chunks using configurable chunk sizes, overlap, and separators for better information retrieval.
+
+Tech: Python, Streamlit
 
 ## 🏆 Achievements & Learning
 
